@@ -6,7 +6,7 @@ from pathlib import Path
 np.random.seed(42)
 
 BASE_DIR = Path (__file__).resolve().parent
-OUTPUT_FILE = BASE_DIR / "sample-data.csv"
+OUTPUT_FILE = BASE_DIR / "sample_data.csv"
 
 Products = {
     "P101": {
